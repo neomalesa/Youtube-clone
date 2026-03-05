@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YTube-Clone</title>
+    <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/1384/1384060.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <input type="checkbox" id="menu-toggle" style="display: none;">
+    <nav>
+        <section class="left-nav">
+
+            <label for="menu-toggle" style="cursor: pointer; display: flex; align-items: center; justify-content: center; padding: 8px; border-radius: 50%;">
+                <img id="menu" src="./menu.svg" alt="menu">
+            </label>
+            <div class="logo-wrapper">
+                <img id="logo" src="./logo.svg" alt="YouTube">
+                <span class="country-code">ZA</span>
+
+            </div>
+
+        </section>
+
+        <section class="center-nav">
+
+            <form class="search-bar">
+                <input id="bar" type="text" placeholder="Search">
+
+                <button id="search-btn">
+                    <img src="./assets/nav/search-btn.svg" alt="">
+                </button>
+
+
+            </form>
+
+            <button id="mic">
+                <img src="./assets/nav/mic.svg" alt="">
+            </button>
+
+        </section>
+
+        <section class="left-nav">
+
+            <button id="create-btn">
+                <img id="create-icn" src="./assets/nav/create.svg" alt="">
+
+                <p>Create</p>
+            </button>
+
+            <button id="bell">
+                <img src="./assets/nav/notification.svg" alt="">
+            </button>
+
+            <a href="" id="profile"><img src="./assets/nav/IMG_6999.jpg" alt=""></a>
+            
+        </section>
+
+    </nav>
+    
+    <aside>
+
+        <section class="subscriptions">
+            <div class="top">
+                <button class="active">
+                    <img src="./home.svg" alt="">
+                    <p>Home</p>
+                </button>
+            
+                <button>
+                    <img src="./assets/shorts.svg" alt="">
+                    <p>Shorts</p>
+                </button>
+
+                <button class="mini-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M20 7H4V6h16v1zm2 3v12H2V10h20zm-1 1H3v10h18v-10zm-11 2.5 7 2.5-7 2.5v-5zM18 4H6V3h12v1z"/></svg>
+                    <p>Subscriptions</p>
+                </button>
+
+                <button class="mini-btn">
+                    <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM7.07 18.28c.43-.9 3.05-1.78 4.93-1.78s4.5.88 4.93 1.78C15.57 19.36 13.86 20 12 20s-3.57-.64-4.93-1.72zm11.29-1.45c-1.43-1.74-4.9-2.33-6.36-2.33s-4.93.59-6.36 2.33C4.62 15.49 4 13.82 4 12c0-4.41 3.59-8 8-8s8 3.59 8 8c0 1.82-.62 3.49-1.64 4.83zM12 6c-1.94 0-3.5 1.56-3.5 3.5S10.06 13 12 13s3.5-1.56 3.5-3.5S13.94 6 12 6zm0 6c-1.38 0-2.5-1.12-2.5-2.5S10.62 7 12 7s2.5 1.12 2.5 2.5S13.38 12 12 12z"/></svg>
+                    <p>You</p>
+                </button>
+                </div>
+           <div class="subs-btns">
+
+                <Button>
+                    <h2>Subscriptions > </h2>
+                </Button>
+
+                <button>
+                    <img id="img" draggable="false" class="style-scope yt-img-shadow" alt="" height="24" width="24"
+                        src="https://yt3.ggpht.com/s5hlNKKDDQWjFGzYNnh8UeOW2j2w6id-cZGx7GdAA3d5Fu7zEi7ZMXEyslysuQUKigXNxtAB=s88-c-k-c0x00ffffff-no-rj">
+                    <p>Apple</p>
+
+                    <img id="broadcast" src="./assets/subscriptions/broadcast.svg" alt="">
+                </button>
+
+                <button>
+                    <img id="img" class="style-scope yt-img-shadow" alt="" height="24"
+                        src="https://yt3.ggpht.com/eIf5fNPcIcj9ig-wZBeq4stFy1lgjWTW1nLT5dYlFkHZprZ03QBiMcbpwNMB6XSBjrSFGtAGQg=s88-c-k-c0x00ffffff-no-rj">
+                    <p>NASA</p>
+
+                    <img id="broadcast" src="./assets/subscriptions/broadcast.svg" alt="">
+                </button>
+
+                <button>
+                    <img id="img" draggable="false" class="style-scope yt-img-shadow" alt="" height="24" width="24"
+                        src="https://yt3.ggpht.com/YfO5-gxdVQCFRp-FdJ0_KI1Yme2DlBVZ9UOhjeI_OZKucTPTrLhALrztr9RwqWsE3SL-xD3YBbc=s88-c-k-c0x00ffffff-no-rj">
+                    <p>Peppa Pig - Official Channel</p>
+
+                    <img id="broadcast" src="./assets/subscriptions/broadcast.svg" alt="">
+                </button>
+
+                <button>
+                    <img id="img" draggable="false" class="style-scope yt-img-shadow" alt="" height="24" width="24"
+                        src="https://yt3.ggpht.com/SCob1v5ukkNEey6geMixlAL8LXJk-bIOAl2h2lnkv0dyU17YHKdbp8-XwBpQQKPh4Q9IzP9mTg=s88-c-k-c0x00ffffff-no-rj">
+                    <p>Auto TopNL</p>
+
+                    <img id="broadcast" src="./assets/subscriptions/broadcast.svg" alt="">
+                </button>
+
+                <button>
+                    <img id="img" draggable="false" class="style-scope yt-img-shadow" alt="" height="24" width="24"
+                        src="https://yt3.ggpht.com/NSOdTQTWlqMy8O_j32dx-ftfTCHMOt04Hm7KZ4pfAK6-eQzQSZMWvvss90kG8KQfJ7iNP3phyA=s88-c-k-c0x00ffffff-no-rj">
+                    <p>DW News</p>
+
+                    <img id="broadcast" src="./assets/subscriptions/broadcast.svg" alt="">
+                </button>
+
+                <button>
+                    <img id="img" draggable="false" class="style-scope yt-img-shadow" alt="" height="24" width="24"
+                        src="https://yt3.ggpht.com/1gDPO-4YPWFErfn3yQBnv0yxpkmiud1m5CrorApkOqUYdNd9FrZQ9xB9C9VmDt4EsgArnlwqAQc=s88-c-k-c0x00ffffff-no-rj">
+                    <p>TEDx Talks</p>
+
+                    <img id="broadcast" src="./assets/subscriptions/broadcast.svg" alt="">
+                </button>
+
+                <button>
+                    <img id="img" draggable="false" class="style-scope yt-img-shadow" alt="" height="24" width="24"
+                        src="https://yt3.ggpht.com/IkYhbAbSKvy-EzdsDQy61LG1jR9a3TDTdBt94AHaUnQusAUbkJYxhaVTQkBUXMa7V6YOE311Vg=s88-c-k-c0x00ffffff-no-rj">
+                    <p>Zaio</p>
+
+                    <img id="broadcast" src="./assets/subscriptions/broadcast.svg" alt="">
+                </button>
+
+                <button>
+                <img src="./assets/subscriptions/arrow-down.svg" alt="">
+                <p>Show More</p>
+                </button>
+            </div>
+
+        </section>
+       
+        <section class="You">
+
+            <button>
+                 <h2>You</h2>
+            </button>
+
+            <div class="btn-you">
+
+                <button>
+                    <img src="./assets/You/history.svg" alt="">
+                    <p>History</p>
+                </button>
+                <button>
+                    <img src="./assets/You/playlist.svg" alt="">
+                    <p>Playlists</p>
+                </button>
+                <button>
+                    <img src="./assets/You/watch-later.svg" alt="">
+                    <p>Watch later</p>
+                </button>
+                <button>
+                    <img src="./assets/You/likedvids.svg" alt="">
+                    <p>Liked videos</p>
+                </button>
+                <button>
+                     <img src="./assets/subscriptions/arrow-down.svg" alt="">
+                     <p>Show More</p>
+                </button>
+
+            </div>
+        </section>
+
+       <section class="explore">
+
+            <button>
+                <h2>Explore</h2>
+            </button>
+    
+            <button>
+                <img src="./assets/explore/music.svg" alt="">
+                <p>Music</p>
+            </button>
+
+            <button>
+                <img src="./assets/explore/gaming.svg" alt="">
+                <p>Gaming</p>
+            </button>
+
+            <button>
+                <img src="./assets/explore/news.svg" alt="">
+                <p>News</p>
+            </button>
+
+            <button>
+                <img src="./assets/subscriptions/arrow-down.svg" alt="">
+                <p>Show More</p>
+            </button>
+
+        </section>
+
+        <section class="More-from-Yt">
+
+            <button>
+                <h2>More from YouTube</h2>
+            </button>
+
+            
+            <button>
+                <img src="./assets/More from  Youtube /premium.svg" alt="">
+                <p>YouTube Premium</p>
+            </button>
+
+            <button>
+                <img src="./assets/More from  Youtube /studio.svg" alt="">
+                <p>YouTube Studio</p>
+            </button>
+
+
+            <button>
+                <img src="./assets/More from  Youtube /music.svg" alt="">
+                <p>YouTube Music</p>
+
+            </button>
+
+            <button>
+                <img src="./assets/More from  Youtube /kids.svg" alt="">
+                <p>YouTube Kids</p>
+
+            </button>
+
+        </section>
+
+        <section class="Other">
+            <button>
+                <img src="./assets/other/settings.svg" alt="">
+                <p>Settings</p>
+
+            </button>
+            <button>
+                <img src="./assets/other/report-hist.svg" alt="">
+                <p>report history</p>
+
+            </button>
+            <button>
+                <img src="./assets/other/help.svg" alt="">
+                <p>Help</p>
+
+            </button>
+            <button>
+                <img src="./assets/other/send-feedb.svg" alt="">
+                <p>Send feedback</p>
+
+            </button>
+
+        </section>
+
+        <section class="footer">
+
+            <div class="about">
+                <a href="">About</a>
+                <a href="">Press</a>
+                <a href="">Copyright</a>
+                <a href="">Contact us</a>
+                <a href="">Creators</a>
+                <a href="">Advertise</a>
+                <a href="">Developers</a>
+                
+            </div>
+
+            <div class="terms">
+                <a href="">Terms</a>
+                <a href="">Privacy</a>
+                <a href="">Policy & Safety</a>
+                <a href="">How YouTube works</a>
+                <a href="">Test new features</a>
+            </div>
+
+            <div class="copyright">
+                <p>© 2026 Google LLC</p>
+            </div>
+        </section>
+    </aside>
+
+    <main>
+        <section class="category">
+            <button class="active">
+                <p>All</p>
+            </button>
+            <button>
+                <p>Music</p>
+            </button>
+            <button>
+                <p>Gaming</p>
+            </button>
+            <button>
+                <p>Live</p>
+            </button>
+            <button>
+                <p>Podcasts</p>
+            </button>
+            <button>
+                <p>News</p>
+            </button>
+            <button>
+                <p>Sports</p>
+            </button>
+            <button>
+                <p>Learning</p>
+            </button>
+            <button>
+                <p>Fashion & Beauty</p>
+            </button>
+            <button>
+                <p>Comedy</p>
+            </button>
+            <button>
+                <p>Technology</p>
+            </button>
+            <button>
+                <p>Programming</p>
+            </button>
+            <button>
+                <p>Artificial Intelligence</p>
+            </button>
+            <button>
+                <p>Cooking</p>
+            </button>
+            <button>
+                <p>Automotive</p>
+            </button>
+            <button>
+                <p>Vlogs</p>
+            </button>
+            <button>
+                <p>Movies & Shows</p>
+            </button>
+            <button>
+                <p>Fitness</p>
+            </button>
+            <button>
+                <p>Travel</p>
+            </button>
+            <button>
+                <p>Science</p>
+            </button>
+            <button>
+                <p>DIY & Crafts</p>
+            </button>
+            <button>
+                <p>Animals</p>
+            </button>
+            <button>
+                <p>Finance</p>
+            </button>
+            <button>
+                <p>Animation</p>
+            </button>
+            <button>
+                <p>Amapiano</p>
+            </button>
+        </section>
+
+        
+        <section class="video-grid">
+
+            <div class="video-card" style="--glow-color: #FF6600;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/CPu_gvshw40/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/CPu_gvshw40?autoplay=1&mute=1&controls=1" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen></iframe>
+
+                    <span class="duration">10:32</span>
+                    
+                    
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar"
+                    src="https://yt3.ggpht.com/Zbm4mW4V96K6krQPWdxwG875RuemWiZBSIllWXriYWVSru4IR6yVKAok0iOxdObeZfecXxUU=s88-c-k-c0x00ffffff-no-rj"
+                        alt="Top Gear Classic Avatar">
+
+                    <div class="video-text">
+                        <h3>Jeremy and Richard Build a Car for Pensioners! | Top Gear Classic</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Top Gear Classic</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">8K views • 1 day ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="video-card" style="--glow-color: #7B2FBE;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/rqCt61ZbU10/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                   <iframe class="thumbnail" 
+                        src="https://www.youtube.com/embed/rqCt61ZbU10?autoplay=1&mute=1&controls=0"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+
+                    <span class="duration">25:08</span>
+                    
+                    <div class="hover-actions">
+                        <button class="action-btn" title="Watch Later">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                                <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                            </svg>
+                        </button>
+                        <button class="action-btn" title="Add to queue">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar"
+                        src="https://yt3.ggpht.com/ytc/AIdro_m8aksXNScLOKv-RBjATnijOQ9SyYcq5X0k14hSWvpENx4=s88-c-k-c0x00ffffff-no-rj"
+                        alt="DIY Perks Avatar">
+
+                    <div class="video-text">
+                        <h3>Building an LED SUPERNOVA!</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">DIY Perks</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">192K views • 1 day ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>      
+            
+                        
+             <div class="video-card" style="--glow-color: #065FD4;">
+
+               <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/myio5GYAPps/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" 
+                        src="https://www.youtube.com/embed/myio5GYAPps?autoplay=1&mute=1&controls=0"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen></iframe>
+
+                    <span class="duration">34:36</span>
+                    
+                    <div class="hover-actions">
+                        <button class="action-btn" title="Watch Later">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                                <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                            </svg>
+                        </button>
+                        <button class="action-btn" title="Add to queue">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="video-info">
+                    <img class="channel-avatar"
+                        src="https://yt3.ggpht.com/IkYhbAbSKvy-EzdsDQy61LG1jR9a3TDTdBt94AHaUnQusAUbkJYxhaVTQkBUXMa7V6YOE311Vg=s88-c-k-c0x00ffffff-no-rj"
+                        alt="Channel Avatar">
+
+                    <div class="video-text">
+                        <h3>HOW TO START YOUR CODING JOURNEY AS A BEGINNER | Start with Zaio</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Zaio</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path
+                                    d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">149K views • 1 month ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path
+                                d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+             </div>
+
+        </section>
+
+        <div class="shorts-header">
+            <img src="./assets/shorts-red.svg" alt="Shorts Icon" width="24" height="24">
+            
+            <h2>Shorts</h2>
+        </div>
+
+        
+        <section class="shorts-grid">
+
+            <div class="short-card" style="--glow-color: #FF0000;">
+                <div class="short-thumb-container">
+                    <img class="static-thumb"
+                        src="https://img.youtube.com/vi/iXpOXTtQr1g/maxresdefault.jpg"
+                        alt="Short thumbnail">
+                    <iframe class="short-iframe"
+                            src="https://www.youtube.com/embed/iXpOXTtQr1g?autoplay=1&mute=1&loop=1&playlist=iXpOXTtQr1g&controls=0&modestbranding=1&rel=0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                </div>
+                <div class="short-info">
+                    <h2>Most Recommendable $99 Headphones</h2>
+                    <p>2.9M views</p>
+                </div>
+            </div>
+
+            <div class="short-card" style="--glow-color: #065FD4;">
+                <div class="short-thumb-container">
+                    <img class="static-thumb"
+                        src="https://img.youtube.com/vi/kVx4GsK7WZ8/maxresdefault.jpg"
+                        alt="Short thumbnail">
+                    <iframe class="short-iframe"
+                            src="https://www.youtube.com/embed/kVx4GsK7WZ8?autoplay=1&mute=1&loop=1&playlist=kVx4GsK7WZ8&controls=0&modestbranding=1&rel=0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                </div>
+                <div class="short-info">
+                    <h2>Apple's Releasing Another iPhone No One Will Buy...</h2>
+                    <p>835K views</p>
+                </div>
+            </div>
+
+            <div class="short-card" style="--glow-color: #62B8F6;">
+                <div class="short-thumb-container">
+                    <img class="static-thumb"
+                        src="https://img.youtube.com/vi/PSolkhI3n-c/maxresdefault.jpg"
+                        alt="Short thumbnail">
+                    <iframe class="short-iframe"
+                            src="https://www.youtube.com/embed/PSolkhI3n-c?autoplay=1&mute=1&loop=1&playlist=PSolkhI3n-c&controls=0&modestbranding=1&rel=0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                </div>
+                <div class="short-info">
+                    <h2>Wheel balancing of Toyota Land Cruiser</h2>
+                    <p>4.1M views</p>
+                </div>
+            </div>
+
+            <div class="short-card" style="--glow-color: #FF6600;">
+                <div class="short-thumb-container">
+                    <img class="static-thumb"
+                        src="https://img.youtube.com/vi/JKDX3qTQhRI/maxresdefault.jpg"
+                        alt="Short thumbnail">
+                    <iframe class="short-iframe"
+                            src="https://www.youtube.com/embed/JKDX3qTQhRI?autoplay=1&mute=1&loop=1&playlist=JKDX3qTQhRI&controls=0&modestbranding=1&rel=0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                </div>
+                <div class="short-info">
+                    <h2>Werbung | This one is so cute! How cool is this function: Battery change of the Nissan Silence S04!</h2>
+                    <p>47M views</p>
+                </div>
+            </div>
+
+            <div class="short-card" style="--glow-color: #7B2FBE;">
+                <div class="short-thumb-container">
+                    <img class="static-thumb"
+                        src="https://img.youtube.com/vi/iPd_Y9rhcQA/maxresdefault.jpg"
+                        alt="Short thumbnail">
+                    <iframe class="short-iframe"
+                            src="https://www.youtube.com/embed/iPd_Y9rhcQA?autoplay=1&mute=1&loop=1&playlist=iPd_Y9rhcQA&controls=0&modestbranding=1&rel=0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen></iframe>
+                </div>
+                <div class="short-info">
+                    <h2>Phones With Peak Aura ☠️</h2>
+                    <p>5M views</p>
+                </div>
+            </div>
+
+        </section>
+
+       
+        <section class="video-grid">
+
+
+        <div class="video-card" style="--glow-color: #2BA640;">
+            <div class="thumbnail-container">
+                <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/zuTcFVxjls4/maxresdefault.jpg" alt="Video thumbnail">
+                
+                <iframe class="thumbnail" src="https://www.youtube.com/embed/zuTcFVxjls4?si=a9kDtgAXcDUYDpkk" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe>
+
+                <span class="duration">19:53</span>
+                
+                <div class="hover-actions">
+                    <button class="action-btn" title="Watch Later">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                            <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                    <button class="action-btn" title="Add to queue">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="video-info">
+                <img class="channel-avatar"
+                    src="https://yt3.ggpht.com/cvXad56QCaeY4BiTij64uuCq6TjFpiGOalfP1k2yqgoXtoGKCI0VS5Eh8xoKuIBLexH2O4Bp_QY=s88-c-k-c0x00ffffff-no-rj"
+                    alt="DRIVETRIBE Avatar">
+
+                <div class="video-text">
+                    <h3>We Upgraded Richard Hammond’s Defender in 24 Hours!</h3>
+                    <div class="channel-details">
+                        <p class="channel-name">DRIVETRIBE</p>
+                        <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                        </svg>
+                    </div>
+                    <p class="stats">1M views • 6 months ago</p>
+                </div>
+                <button class="menu-icon">
+                    <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                        <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+
+        <div class="video-card" style="--glow-color: #62B8F6;">
+        <div class="thumbnail-container">
+            <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/9hfqVrVIsyU/maxresdefault.jpg" alt="Video thumbnail">
+            
+            <iframe class="thumbnail" src="https://www.youtube.com/embed/9hfqVrVIsyU?si=TI4EiucuObMAduSn" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen></iframe>
+
+            <span class="duration">10:05</span>
+            
+            <div class="hover-actions">
+                <button class="action-btn" title="Watch Later">
+                    <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                        <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                        <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                    </svg>
+                </button>
+                <button class="action-btn" title="Add to queue">
+                    <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                        <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="video-info">
+            <img class="channel-avatar" src="https://yt3.ggpht.com/zbPzRWTIiIg_sNPoAgBf4COWvAoac3vgbiTEu1dfpqH3YPDNvnxMjDtAGftuw5EPx8wfSjMzr2I=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+            <div class="video-text">
+                <h3>Captain Explains How He Docks the World’s Biggest Cruise Ship | WSJ Booked</h3>
+                <div class="channel-details">
+                    <p class="channel-name">The World Street Journal</p>
+                    <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                        <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                    </svg>
+                </div>
+                <p class="stats">120K views • 2 days ago</p>
+            </div>
+            <button class="menu-icon">
+                <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                    <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                </svg>
+            </button>
+        </div>
+        </div>
+
+        <div class="video-card" style="--glow-color: #FF6600;">
+            <div class="thumbnail-container">
+                <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/yTP-BF_fM3s/maxresdefault.jpg" alt="Video thumbnail">
+                
+                <iframe class="thumbnail" src="https://www.youtube.com/embed/yTP-BF_fM3s?si=w6JhgBtfC2oo0E7N" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe>
+
+                <span class="duration">14:20</span>
+                
+                <div class="hover-actions">
+                    <button class="action-btn" title="Watch Later">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                            <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                    <button class="action-btn" title="Add to queue">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-info">
+                <img class="channel-avatar" src="https://yt3.ggpht.com/HkbJVMsJRgF8QZ6a_7UG8vTMRttEd2-6Imrm06tu2nIas2YQzB73GiG4g1dS4fq0FDxXLr2-9A=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                <div class="video-text">
+                    <h3>Clarkson's Farm Moments That Had Us In Stitches 🤣 | Clarkson's Farm</h3>
+                    <div class="channel-details">
+                        <p class="channel-name">Amazon Prime Video UK &</p>
+                        <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                        </svg>
+                    </div>
+                    <p class="stats">85K views • 5 hours ago</p>
+                </div>
+                <button class="menu-icon">
+                    <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                        <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="video-card" style="--glow-color: #2BA640;">
+            <div class="thumbnail-container">
+                <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/7gfnwDe55VI/maxresdefault.jpg" alt="Video thumbnail">
+                
+                <iframe class="thumbnail" src="https://www.youtube.com/embed/7gfnwDe55VI?si=zFk1oSHTP1GziJxi" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe>
+
+                <span class="duration">8:45</span>
+                
+                <div class="hover-actions">
+                    <button class="action-btn" title="Watch Later">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                            <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                    <button class="action-btn" title="Add to queue">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-info">
+                <img class="channel-avatar" src="https://yt3.ggpht.com/HkbJVMsJRgF8QZ6a_7UG8vTMRttEd2-6Imrm06tu2nIas2YQzB73GiG4g1dS4fq0FDxXLr2-9A=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                <div class="video-text">
+                    <h3>Gordon Ramsay Cooks Up A Delicious Shake And Bake Pork Chop</h3>
+                    <div class="channel-details">
+                        <p class="channel-name">Gordon Ramsay</p>
+                        <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                        </svg>
+                    </div>
+                    <p class="stats">163K views • 4 days ago</p>
+                </div>
+                <button class="menu-icon">
+                    <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                        <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="video-card" style="--glow-color: #7B2FBE;">
+            <div class="thumbnail-container">
+                <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/9K3sH-VzaIA/maxresdefault.jpg" alt="Video thumbnail">
+                
+                <iframe class="thumbnail" src="https://www.youtube.com/embed/9K3sH-VzaIA?si=2cx3ckNmhgoIvTgP" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe>
+
+                <span class="duration">12:30</span>
+                
+                <div class="hover-actions">
+                    <button class="action-btn" title="Watch Later">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                            <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                    <button class="action-btn" title="Add to queue">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-info">
+                <img class="channel-avatar" src="https://yt3.ggpht.com/lqWmzoQzryPabvtz5Ylr7BvplXqoRLoPN6hcQRbMGx0QPdbNHYpw7gtzKybY5Vt7AHY9KQyaoGY=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                <div class="video-text">
+                    <h3>SURPRISING MY WIFE WITH HER DREAM CAR!</h3>
+                    <div class="channel-details">
+                        <p class="channel-name">Shmee150</p>
+                        <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                        </svg>
+                    </div>
+                    <p class="stats">450K views • 3 days ago</p>
+                </div>
+                <button class="menu-icon">
+                    <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                        <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="video-card" style="--glow-color: #065FD4;">
+            <div class="thumbnail-container">
+                <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/l5ggH-YhuAw/maxresdefault.jpg" alt="Video thumbnail">
+                
+                <iframe class="thumbnail" src="https://www.youtube.com/embed/l5ggH-YhuAw?si=XYv4DYiKAecnSwKC" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                    allowfullscreen></iframe>
+
+                <span class="duration">18:02</span>
+                
+                <div class="hover-actions">
+                    <button class="action-btn" title="Watch Later">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                            <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                        </svg>
+                    </button>
+                    <button class="action-btn" title="Add to queue">
+                        <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                            <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-info">
+                <img class="channel-avatar" src="https://yt3.ggpht.com/VcMAZdbmJTF8HLc_xxCMnMxZxSAqfoATLMUZc2L1gepFSWIc-Ah3lC2W9gtCGhnEl4f32uuqJJo=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                <div class="video-text">
+                    <h3>I made a real BMO local AI agent with a Raspberry Pi and Ollama</h3>
+                    <div class="channel-details">
+                        <p class="channel-name">brenpoly</p>
+                        <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                        </svg>
+                    </div>
+                    <p class="stats">92K views • 1 month ago</p>
+                </div>
+                <button class="menu-icon">
+                    <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                        <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+  
+        </section>
+
+
+        <div class="shorts-header"> 
+            <h2>Explore more topics</h2>
+        </div>
+
+        <section class="category">
+            <button class="active">
+                <p>All</p>
+            </button>
+            <button>
+                <p>Music</p>
+            </button>
+            <button>
+                <p>Gaming</p>
+            </button>
+            <button>
+                <p>Live</p>
+            </button>
+            <button>
+                <p>Podcasts</p>
+            </button>
+            <button>
+                <p>News</p>
+            </button>
+            <button>
+                <p>Sports</p>
+            </button>
+            <button>
+                <p>Learning</p>
+            </button>
+            <button>
+                <p>Fashion & Beauty</p>
+            </button>
+            <button>
+                <p>Comedy</p>
+            </button>
+            <button>
+                <p>Technology</p>
+            </button>
+            <button>
+                <p>Programming</p>
+            </button>
+            <button>
+                <p>Artificial Intelligence</p>
+            </button>
+            <button>
+                <p>Cooking</p>
+            </button>
+            <button>
+                <p>Automotive</p>
+            </button>
+            <button>
+                <p>Vlogs</p>
+            </button>
+            <button>
+                <p>Movies & Shows</p>
+            </button>
+            <button>
+                <p>Fitness</p>
+            </button>
+            <button>
+                <p>Travel</p>
+            </button>
+            <button>
+                <p>Science</p>
+            </button>
+            <button>
+                <p>DIY & Crafts</p>
+            </button>
+            <button>
+                <p>Animals</p>
+            </button>
+            <button>
+                <p>Finance</p>
+            </button>
+            <button>
+                <p>Animation</p>
+            </button>
+            <button>
+                <p>Amapiano</p>
+            </button>
+        </section>
+
+        <section class="video-grid">
+
+           <div class="video-card">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/j2WmhEV84_o/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/j2WmhEV84_o?si=V4Z5rtCEB9dp-heA" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+
+                    <span class="duration">10:05</span>
+                    
+                    <div class="hover-actions">
+                        <button class="action-btn" title="Watch Later">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                                <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                            </svg>
+                        </button>
+                        <button class="action-btn" title="Add to queue">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/vUYBB-QqNSAnioHRIgNv-A6hC0uVFmOgMtGgUQv6qkSzG1yfm8N3PF-dRXPhyjLB6M6IodpSCB4=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                    <div class="video-text">
+                        <h3>Afro House Jazz Mix | (Slow Burn) Nighttime Session | Ideal for Late Hours & Flow</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Rhym & Form</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">90K views • 10 days ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card" style="--glow-color: #2BA640;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/MeRAzsRThM0/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/MeRAzsRThM0?si=Gssbt0SUKFbmJeJ1" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+
+                    <span class="duration">14:20</span>
+                    
+                    <div class="hover-actions">
+                        <button class="action-btn" title="Watch Later">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                                <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                            </svg>
+                        </button>
+                        <button class="action-btn" title="Add to queue">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/YdHBo8TCK3S6rjFIb85iDZByLkdqR49fA9v6tMY6LLqb9kPYqaNTRW9Ef3j_OKUkwzfSOpJR=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                    <div class="video-text">
+                        <h3>What My $292k Income ACTUALLY Looks Like In NYC (Software Engineer)</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Numeral Media</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">85K views • 5 hours ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card" style="--glow-color: #62B8F6;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/nNIE-4EALis/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/nNIE-4EALis?si=kHIaCqvuD3zAg6gh" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+
+                    <span class="duration">8:45</span>
+                    
+                    <div class="hover-actions">
+                        <button class="action-btn" title="Watch Later">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                                <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                            </svg>
+                        </button>
+                        <button class="action-btn" title="Add to queue">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/1gEFA2gk3AHgQew_mJrPvWcoJYl5JC2UCrduiWeA6vIrTuqU2jMNHpMoT2Q73a_9XfZfdmw34w=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                    <div class="video-text">
+                        <h3>2027 Mercedes-Benz S-Class: Quietly Extraordinary</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Autotrader</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">1.2M views • 1 week ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card" style="--glow-color: #FF6600;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/-tnbCuxAq94/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/-tnbCuxAq94?si=9x9oVt3VYT0aMIgp" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+
+                    <span class="duration">12:30</span>
+                    
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/upFyBpFm1Hu7gwerOEEABvueC9uwgm9zIP7wthfpXpLhZueII9suZ_dxEwDHVPDFK-FJBKgezg=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                    <div class="video-text">
+                        <h3>How petrol stations have exploded into premium third spaces</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">The Debrief Network</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">4.5K views • 3 days ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card" style="--glow-color: #7B2FBE;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/ZAJSaN8Z3Ik/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/ZAJSaN8Z3Ik?si=taaSMlcF96b-P3Hd" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+
+                    <span class="duration">18:02</span>
+                    
+                    
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/bkPSa9OfzotTK3wpoAvCX9OvM3tmd3gQ1j7_ay1xhljwHrTm194nKjqdxNM-AEFjLaU22xPR=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                    <div class="video-text">
+                        <h3>How the Olympics Are Mixed LIVE 4,000 Miles Away</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Dallas Taylor</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">320K views • 2 weeks ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card" style="--glow-color: #065FD4;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/bjdBVZa66oU/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/bjdBVZa66oU?si=XvAj_A25JG9zrRDH" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+
+                    <span class="duration">11:15</span>
+                    
+                    <div class="hover-actions">
+                        <button class="action-btn" title="Watch Later">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7z" />
+                                <path d="M12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9zm0 17c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                            </svg>
+                        </button>
+                        <button class="action-btn" title="Add to queue">
+                            <svg viewBox="0 0 24 24" fill="white" width="20" height="20">
+                                <path d="M22 7H2v1h20V7zm-9 5H2v-1h11v1zm0 4H2v-1h11v1zm2 3v-8l7 4-7 4z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/_AYZE3VGGjlD8tLScyYLu9jQ_mUQYpCoeUNb4mP1hjGO-xaZr5_X4bhL3Zv9wHdnuU4rnycSTg=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                    <div class="video-text">
+                        <h3>What are skills?</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Claude</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">270K views • 1 days ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card" style="--glow-color: #FF6600;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/eZ8P3inamzU/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/eZ8P3inamzU?si=WhTLOeqd5nnTSgIV" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+                    <span class="duration">22:05</span>
+                
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/ytc/AIdro_meOnUXN1-6czIAUcKJnAnjA4mgdANxj9MoFQ9rAKXrpnY=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                    <div class="video-text">
+                        <h3>Man Builds a FULLY FUNCTIONAL $12,000 Scale LAMBORGHINI V12 RC | @septemberflow</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Gear Tech HD</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">4.2M views • 2 months ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card" style="--glow-color: #FF0000;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/t5muHIO3dKU/maxresdefault.jpg" alt="I Built a Virus for this Cocky Scammer thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/t5muHIO3dKU?si=8-RXKdDp6wsUB9oq" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+
+                    <span class="duration">18:10</span>
+                
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/uE6umj6hqNQR9AcOYvXUDnr7OFdhBRQbIsnOxS3nn2AzHkFNiUTwNbKeen0VJIBzU3WNOfWWnA=s88-c-k-c0x00ffffff-no-rj" alt="Scammer Payback Avatar">
+                    <div class="video-text">
+                        <h3>I Built a Virus for this Cocky Scammer</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">Scammer Payback</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">635K views • 1 day ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card" style="--glow-color: #065FD4;">
+                <div class="thumbnail-container">
+                    <img class="thumbnail static-thumb" src="https://img.youtube.com/vi/p9jZXhYF6Zk/maxresdefault.jpg" alt="Video thumbnail">
+                    
+                    <iframe class="thumbnail" src="https://www.youtube.com/embed/p9jZXhYF6Zk?si=p2fXLYf4GtqfyCQw" frameborder="0"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen></iframe>
+
+                    <span class="duration">16:30</span>
+
+                </div>
+
+                <div class="video-info">
+                    <img class="channel-avatar" src="https://yt3.ggpht.com/P3okMkJxGF4rNPDAmWaeFTTFUpXMdVpxsVeMJxWwxiatwIo-z7RRVBH87wGMnnbRiNZ6H0AbEw=s88-c-k-c0x00ffffff-no-rj" alt="Channel Avatar">
+                    <div class="video-text">
+                        <h3M>Minions & Monsters | Official Trailer | Experience It In IMAX®</h3>
+                        <div class="channel-details">
+                            <p class="channel-name">    IMAX</p>
+                            <svg class="verified-icon" viewBox="0 0 24 24" width="14" height="14" fill="#606060">
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zM9.8 17.3l-4.2-4.1L7 11.8l2.8 2.7L17 7.4l1.4 1.4-8.6 8.5z" />
+                            </svg>
+                        </div>
+                        <p class="stats">345K views • 3 weeks ago</p>
+                    </div>
+                    <button class="menu-icon">
+                        <svg viewBox="0 0 24 24" fill="#0f0f0f" width="24" height="24">
+                            <path d="M12 16.5c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5.67-1.5 1.5-1.5zM10.5 12c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5zm0-6c0 .83.67 1.5 1.5 1.5s1.5-.67 1.5-1.5-.67-1.5-1.5-1.5-1.5.67-1.5 1.5z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</body>
+
+</html>
